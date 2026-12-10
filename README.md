@@ -2,39 +2,11 @@
 
 **Matemática Industrial · Otimização de código · Aprendizado de máquina**
 
-Meu foco é fazer o código rodar mais rápido preservando a qualidade dos resultados. Trabalho com otimização de algoritmos e fluxos de processamento, especialmente em projetos de aprendizado de máquina e análise de sinais de eletrocardiograma (ECG).
+Trabalho com otimização de algoritmos e fluxos de processamento de scripts, especialmente em projetos de aprendizado de máquina e análise de sinais de eletrocardiograma (ECG).
 
-## Tecnologias principais
+## Projeto em destaque
 
-![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)
-![Numba](https://img.shields.io/badge/Numba-286749?style=flat-square&logo=numba&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-345CA8?style=flat-square&logo=numpy&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-361470?style=flat-square&logo=pandas&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-B84023?style=flat-square&logo=pytorch&logoColor=white)
-
-## Estudos e ferramentas
-
-### Estudando atualmente
-
-![C++](https://img.shields.io/badge/C%2B%2B-24588C?style=flat-square&logo=cplusplus&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-252832?style=flat-square&logo=unrealengine&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-A84B0C?style=flat-square&logo=blender&logoColor=white)
-
-Na Unreal Engine e no Blender, meu foco de estudo é iluminação e animação.
-
-### Ferramentas
-
-![Linux](https://img.shields.io/badge/Linux-3D484D?style=flat-square&logo=linux&logoColor=white)
-![Podman](https://img.shields.io/badge/Podman-674490?style=flat-square&logo=podman&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-5141A4?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNNyAyMWE2IDYgMCAwIDEtMi0xMS42NkE3IDcgMCAwIDEgMTguNCA4YzMuMi4yIDUuNiAyLjkgNS42IDYuMyAwIDMuNy0yLjkgNi43LTYuNSA2LjdaIi8%2BPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTE0MUE0IiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJtOCAxMSAzIDMtMyAzbTUgMGg0Ii8%2BPC9zdmc%2B)
-![Claude Code](https://img.shields.io/badge/Claude%20Code-93472E?style=flat-square&logo=claudecode&logoColor=white)
-
-### Quero aprender
-
-![Godot](https://img.shields.io/badge/Godot-285E85?style=flat-square&logo=godotengine&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-A63F25?style=flat-square&logo=rust&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-5D378D?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJtMTIgMSAxMCA1LjV2MTFMMTIgMjMgMiAxNy41di0xMVoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9IiM1RDM3OEQiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0xMSA5YTMuMiAzLjIgMCAxIDAgMCA2bTMtNS0xIDVtNC01LTEgNW0tMy41LTMuM2g1bS01LjUgMmg1Ii8%2BPC9zdmc%2B)
-
+- [Optimizer Pipeline to Decision Diagram](https://github.com/AT-roger/Optimizer-Pipeline-to-Decision-Diagram): O **DD.52** implementa um diagrama de decisão restrito em Python, utilizando conjuntos para agilizar consultas, agrupar estados equivalentes e atualizar as camadas do diagrama em O(1). 
 
 ## 🛠 Pesquisa e monografia
 
@@ -49,17 +21,39 @@ No pré-processamento, trabalho com reamostragem e combinações lineares de sin
 - **A Compact Deep Learning Architecture for Multi-Label ECG Classification Using the PTB-XL Dataset.** Autor principal. O trabalho propõe uma arquitetura de aprendizado profundo com poucos parâmetros para classificação multirrótulo de ECGs. Publicado nos anais do CBEB 2026. **Qualis Eventos histórico do CBEB** — B4 (Computação, 2017–2020). [DOI 10.5281/zenodo.22213388](https://zenodo.org/records/22213388) · [Relatório da CAPES](https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/avaliacao/09012022_RELATORIOQUALISEVENTOS20172020COMPUTACAO.PDF#page=8)
 - **ECG-Based Chagas Disease Classification under Weak Self-Reported Labels: A Comparison of Target Definitions in CODE-15%.** Em coautoria, ajudei a estruturar o estudo que compara definições da variável-alvo para a classificação da doença de Chagas com rótulos autorrelatados. Publicado nos anais do CBEB 2026. **Qualis Eventos histórico do CBEB** — B4 (Computação, 2017–2020). [DOI 10.5281/zenodo.23765699](https://zenodo.org/records/23765699) · [Relatório da CAPES](https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/avaliacao/09012022_RELATORIOQUALISEVENTOS20172020COMPUTACAO.PDF#page=8)
 
-## Projeto em destaque
 
-O **DD.52** implementa um diagrama de decisão restrito em Python. O algoritmo usa conjuntos para agilizar consultas, agrupar estados equivalentes e atualizar as camadas do diagrama. [Optimizer Pipeline to Decision Diagram](https://github.com/AT-roger/Optimizer-Pipeline-to-Decision-Diagram)
+
+
+## 🛠 Tecnologias principais
+
+![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)
+![Numba](https://img.shields.io/badge/Numba-286749?style=flat-square&logo=numba&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-345CA8?style=flat-square&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-361470?style=flat-square&logo=pandas&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-B84023?style=flat-square&logo=pytorch&logoColor=white)
+
+### Ferramentas
+
+![Linux](https://img.shields.io/badge/Linux-3D484D?style=flat-square&logo=linux&logoColor=white)
+![Podman](https://img.shields.io/badge/Podman-674490?style=flat-square&logo=podman&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-5141A4?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNNyAyMWE2IDYgMCAwIDEtMi0xMS42NkE3IDcgMCAwIDEgMTguNCA4YzMuMi4yIDUuNiAyLjkgNS42IDYuMyAwIDMuNy0yLjkgNi43LTYuNSA2LjdaIi8%2BPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTE0MUE0IiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJtOCAxMSAzIDMtMyAzbTUgMGg0Ii8%2BPC9zdmc%2B)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-93472E?style=flat-square&logo=claudecode&logoColor=white)
+
+### Estudando atualmente
+
+Com foco no estudo de iluminação e animação de modelos 3D.
+
+![C++](https://img.shields.io/badge/C%2B%2B-24588C?style=flat-square&logo=cplusplus&logoColor=white)
+![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-252832?style=flat-square&logo=unrealengine&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-A84B0C?style=flat-square&logo=blender&logoColor=white)
+
+### Querendo aprender
+
+![Godot](https://img.shields.io/badge/Godot-285E85?style=flat-square&logo=godotengine&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-A63F25?style=flat-square&logo=rust&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-5D378D?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJtMTIgMSAxMCA1LjV2MTFMMTIgMjMgMiAxNy41di0xMVoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9IiM1RDM3OEQiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0xMSA5YTMuMiAzLjIgMCAxIDAgMCA2bTMtNS0xIDVtNC01LTEgNW0tMy41LTMuM2g1bS01LjUgMmg1Ii8%2BPC9zdmc%2B)
 
 ## Estatísticas do GitHub
-
-| Repositórios públicos | Commits | Pull requests | Issues | Estrelas |
-| ---: | ---: | ---: | ---: | ---: |
-| 6 | 47 | 0 | 0 | 0 |
-
-### Arquivos por extensão
 
 | Extensão | Linguagem ou formato | Arquivos |
 | --- | --- | ---: |
