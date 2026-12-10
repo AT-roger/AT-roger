@@ -54,4 +54,19 @@ Na Unreal Engine e no Blender, meu foco de estudo é iluminação e animação.
 
 ## Estatísticas do GitHub
 
-<img src="metrics.svg" alt="Atividade pública do GitHub e arquivos por extensão: 21 arquivos .py, 17 arquivos .jl, 5 arquivos .ipynb, 2 arquivos .html, 1 arquivo .css." width="480">
+| Repositórios públicos | Commits | Pull requests | Issues | Estrelas |
+| ---: | ---: | ---: | ---: | ---: |
+| 6 | 47 | 0 | 0 | 0 |
+
+### Arquivos por extensão
+
+| Extensão | Linguagem ou formato | Arquivos |
+| --- | --- | ---: |
+| `.py` | Python | 21 |
+| `.jl` | Julia | 17 |
+| `.ipynb` | Jupyter Notebook | 5 |
+| `.html` | HTML | 2 |
+| `.css` | CSS | 1 |
+| | **Total** | **46** |
+
+Contagem dos repositórios públicos em 10 de dezembro de 2026.
