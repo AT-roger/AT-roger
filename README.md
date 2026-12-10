@@ -58,11 +58,7 @@ Na Unreal Engine e no Blender, meu foco de estudo é iluminação e animação.
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AT-roger&amp;theme=github_dark">
   <img alt="Estatísticas públicas de AT-roger no GitHub" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AT-roger&amp;theme=github" width="340">
 </picture>
-
-### Linguagens nos projetos
-
-![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)
-![Julia](https://img.shields.io/badge/Julia-654394?style=flat-square&logo=julia&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=181818)
-![HTML](https://img.shields.io/badge/HTML-B83D22?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-6241AA?style=flat-square&logo=css&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=AT-roger&amp;layout=donut&amp;hide=jupyter%20notebook&amp;theme=github_dark&amp;custom_title=Linguagens%20dos%20reposit%C3%B3rios%20p%C3%BAblicos&amp;card_width=340">
+  <img alt="Distribuição por volume de código das linguagens dos repositórios públicos de AT-roger" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AT-roger&amp;layout=donut&amp;hide=jupyter%20notebook&amp;theme=default&amp;custom_title=Linguagens%20dos%20reposit%C3%B3rios%20p%C3%BAblicos&amp;card_width=340" width="365">
+</picture>
