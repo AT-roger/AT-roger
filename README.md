@@ -45,6 +45,6 @@ Na Unreal Engine e no Blender, meu foco de estudo é iluminação e animação.
 
 ### Quero aprender
 
-![C#](https://img.shields.io/badge/C%23-5D378D?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJtMTIgMSAxMCA1LjV2MTFMMTIgMjMgMiAxNy41di0xMVoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9IiM1RDM3OEQiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0xMSA5YTMuMiAzLjIgMCAxIDAgMCA2bTMtNS0xIDVtNC01LTEgNW0tMy41LTMuM2g1bS01LjUgMmg1Ii8%2BPC9zdmc%2B)
 ![Godot](https://img.shields.io/badge/Godot-285E85?style=flat-square&logo=godotengine&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-A63F25?style=flat-square&logo=rust&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-5D378D?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJtMTIgMSAxMCA1LjV2MTFMMTIgMjMgMiAxNy41di0xMVoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9IiM1RDM3OEQiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0xMSA5YTMuMiAzLjIgMCAxIDAgMCA2bTMtNS0xIDVtNC01LTEgNW0tMy41LTMuM2g1bS01LjUgMmg1Ii8%2BPC9zdmc%2B)
