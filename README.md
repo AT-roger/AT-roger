@@ -30,6 +30,20 @@ O **DD.52** implementa um diagrama de decisão restrito em Python. O algoritmo u
 
 ## Estudos e ferramentas
 
-- **Estudando atualmente** — C++ e Unreal Engine, com foco em iluminação e animação na Unreal.
-- **Ferramentas** — Claude Code e Codex.
-- **Quero aprender** — C# e Godot.
+### Estudando atualmente
+
+![C++](https://img.shields.io/badge/C%2B%2B-24588C?style=flat-square&logo=cplusplus&logoColor=white)
+![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-252832?style=flat-square&logo=unrealengine&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-A84B0C?style=flat-square&logo=blender&logoColor=white)
+
+Na Unreal Engine e no Blender, meu foco de estudo é iluminação e animação.
+
+### Ferramentas
+
+![Claude Code](https://img.shields.io/badge/Claude%20Code-93472E?style=flat-square&logo=claudecode&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-5141A4?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNNyAyMWE2IDYgMCAwIDEtMi0xMS42NkE3IDcgMCAwIDEgMTguNCA4YzMuMi4yIDUuNiAyLjkgNS42IDYuMyAwIDMuNy0yLjkgNi43LTYuNSA2LjdaIi8%2BPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTE0MUE0IiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJtOCAxMSAzIDMtMyAzbTUgMGg0Ii8%2BPC9zdmc%2B)
+
+### Quero aprender
+
+![C#](https://img.shields.io/badge/C%23-5D378D?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJtMTIgMSAxMCA1LjV2MTFMMTIgMjMgMiAxNy41di0xMVoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9IiM1RDM3OEQiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0xMSA5YTMuMiAzLjIgMCAxIDAgMCA2bTMtNS0xIDVtNC01LTEgNW0tMy41LTMuM2g1bS01LjUgMmg1Ii8%2BPC9zdmc%2B)
+![Godot](https://img.shields.io/badge/Godot-285E85?style=flat-square&logo=godotengine&logoColor=white)
