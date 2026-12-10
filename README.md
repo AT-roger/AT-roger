@@ -54,11 +54,4 @@ Na Unreal Engine e no Blender, meu foco de estudo é iluminação e animação.
 
 ## Estatísticas do GitHub
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AT-roger&amp;theme=github_dark">
-  <img alt="Estatísticas públicas de AT-roger no GitHub" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AT-roger&amp;theme=github" width="340">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=AT-roger&amp;layout=donut&amp;hide=jupyter%20notebook&amp;theme=github_dark&amp;custom_title=Linguagens%20dos%20reposit%C3%B3rios%20p%C3%BAblicos&amp;card_width=340">
-  <img alt="Distribuição por volume de código das linguagens dos repositórios públicos de AT-roger" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AT-roger&amp;layout=donut&amp;hide=jupyter%20notebook&amp;theme=default&amp;custom_title=Linguagens%20dos%20reposit%C3%B3rios%20p%C3%BAblicos&amp;card_width=340" width="365">
-</picture>
+<img src="metrics.svg" alt="Atividade pública do GitHub e arquivos por extensão: 18 arquivos .py, 3 arquivos .ipynb, 2 arquivos .html, 1 arquivos .css." width="480">
