@@ -58,7 +58,11 @@ Na Unreal Engine e no Blender, meu foco de estudo é iluminação e animação.
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AT-roger&amp;theme=github_dark">
   <img alt="Estatísticas públicas de AT-roger no GitHub" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AT-roger&amp;theme=github" width="340">
 </picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AT-roger&amp;theme=github_dark">
-  <img alt="Linguagens por repositório público de AT-roger" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AT-roger&amp;theme=github" width="340">
-</picture>
+
+### Linguagens nos projetos
+
+![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)
+![Julia](https://img.shields.io/badge/Julia-654394?style=flat-square&logo=julia&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=181818)
+![HTML](https://img.shields.io/badge/HTML-B83D22?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-6241AA?style=flat-square&logo=css&logoColor=white)
