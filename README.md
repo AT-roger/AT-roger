@@ -12,7 +12,7 @@ Meu foco é fazer o código rodar mais rápido preservando a qualidade dos resul
 ![pandas](https://img.shields.io/badge/pandas-361470?style=flat-square&logo=pandas&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-B84023?style=flat-square&logo=pytorch&logoColor=white)
 
-## Pesquisa e monografia
+## 🛠 Pesquisa e monografia
 
 Minha monografia sobre classificação da doença de Chagas a partir de ECGs está concluída e aguarda defesa. O projeto explora modelos com poucos parâmetros para reduzir o custo computacional, preservando o desempenho da classificação.
 
