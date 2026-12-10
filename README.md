@@ -43,6 +43,7 @@ Na Unreal Engine e no Blender, meu foco de estudo é iluminação e animação.
 
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-93472E?style=flat-square&logo=claudecode&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-5141A4?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNNyAyMWE2IDYgMCAwIDEtMi0xMS42NkE3IDcgMCAwIDEgMTguNCA4YzMuMi4yIDUuNiAyLjkgNS42IDYuMyAwIDMuNy0yLjkgNi43LTYuNSA2LjdaIi8%2BPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTE0MUE0IiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJtOCAxMSAzIDMtMyAzbTUgMGg0Ii8%2BPC9zdmc%2B)
+![Linux](https://img.shields.io/badge/Linux-3D484D?style=flat-square&logo=linux&logoColor=white)
 
 ### Quero aprender
 
