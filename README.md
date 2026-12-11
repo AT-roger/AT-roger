@@ -37,4 +37,4 @@ No pré-processamento, trabalho com reamostragem e combinações lineares de sin
 
 ## 📫 Contato
 
-[![E-mail](https://img.shields.io/badge/E--mail-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:rger0904@hotmail.com)
+[![E-mail](https://img.shields.io/badge/E--mail-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](https://outlook.live.com/mail/0/deeplink/compose?to=rger0904@hotmail.com)
