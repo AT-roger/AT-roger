@@ -20,11 +20,15 @@ Trabalho com otimização de algoritmos e fluxos de processamento de scripts, es
 
 ## 💼 Experiência acadêmica e bolsas
 
-| Experiência | Duração |
-| --- | --- |
-| Monitoria acadêmica — Programa de Iniciação à Docência (PID), UFC, bolsista, 12 h semanais | 03/2024 – 11/2024 (9 meses) |
-| Bolsa de Iniciação Tecnológica e Industrial (ITI) | 10 meses |
-| Bolsa do Programa Institucional de Bolsas de Iniciação Científica (PIBIC) | 6 meses |
+| Experiência | Instituição / financiamento | Período | Duração |
+| --- | --- | --- | --- |
+| Monitoria acadêmica — Programa de Iniciação à Docência (PID), 12 h semanais | UFC | 03/2024 – 11/2024 | 9 meses |
+| Iniciação Tecnológica Industrial (ITI) | UFC / CNPq | 01/05/2025 – 28/02/2026 | 10 meses |
+| Iniciação Científica (PIBIC), 64 h mensais | UFC / CNPq | 01/03/2026 – 31/08/2026 | 6 meses |
+
+**Projeto PIBIC:** Técnicas de Aprendizagem Automática para Detecção de Doença de Chagas através do Sinal ECG. Orientador: Prof. Dr. João Paulo do Vale Madeiro.
+
+**Total:** 25 meses de bolsas acadêmicas, contando os meses de vigência informados.
 
 ## 🎓 Pesquisa e monografia
 
