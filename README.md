@@ -1,4 +1,4 @@
-# Olá, eu me chamo Rogério F Rodrigues Jr.
+# Olá, eu me chamo Rogério F Rodrigues Jr 👋.
 
 **Matemática Industrial · Otimização de código · Aprendizado de máquina**
 
