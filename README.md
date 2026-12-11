@@ -18,18 +18,6 @@ Trabalho com otimização de algoritmos e fluxos de processamento de scripts, es
 | **Querendo aprender** | ![Godot](https://img.shields.io/badge/Godot-285E85?style=flat-square&logo=godotengine&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-A63F25?style=flat-square&logo=rust&logoColor=white) ![C#](https://img.shields.io/badge/C%23-5D378D?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJtMTIgMSAxMCA1LjV2MTFMMTIgMjMgMiAxNy41di0xMVoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9IiM1RDM3OEQiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0xMSA5YTMuMiAzLjIgMCAxIDAgMCA2bTMtNS0xIDVtNC01LTEgNW0tMy41LTMuM2g1bS01LjUgMmg1Ii8%2BPC9zdmc%2B) | |
 
 
-## 💼 Experiência acadêmica e bolsas
-
-| Experiência | Instituição / financiamento | Período | Duração |
-| --- | --- | --- | --- |
-| Monitoria acadêmica — Programa de Iniciação à Docência (PID), 12 h semanais | UFC | 03/2024 – 11/2024 | 9 meses |
-| Iniciação Tecnológica Industrial (ITI) | UFC / CNPq | 01/05/2025 – 28/02/2026 | 10 meses |
-| Iniciação Científica (PIBIC), 64 h mensais | UFC / CNPq | 01/03/2026 – 31/08/2026 | 6 meses |
-
-**Projeto PIBIC:** Técnicas de Aprendizagem Automática para Detecção de Doença de Chagas através do Sinal ECG. Orientador: Prof. Dr. João Paulo do Vale Madeiro.
-
-**Total:** 25 meses de bolsas acadêmicas, contando os meses de vigência informados.
-
 ## 🎓 Pesquisa e monografia
 
 Minha monografia sobre classificação da doença de Chagas a partir de ECGs está concluída e aguarda defesa. O projeto explora modelos com poucos parâmetros para reduzir o custo computacional, preservando o desempenho da classificação.
@@ -42,6 +30,18 @@ No pré-processamento, trabalho com reamostragem e combinações lineares de sin
 - **Automated Detection of Chagas Disease via CatBoost.** Primeiro autor. Publicado nos anais do Congresso Brasileiro de Inteligência Computacional (CBIC 2025). O estudo aplica CatBoost a características extraídas de sinais de ECG para detectar a doença de Chagas. **Qualis Eventos histórico do CBIC** — B4 (Computação, 2017–2020). [DOI 10.21528/CBIC2025-1189924](https://sbia.org.br/eventos/cbic_2025/cbic2025-1189924/) · [Relatório da CAPES](https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/avaliacao/09012022_RELATORIOQUALISEVENTOS20172020COMPUTACAO.PDF#page=9)
 - **A Compact Deep Learning Architecture for Multi-Label ECG Classification Using the PTB-XL Dataset.** Autor principal. O trabalho propõe uma arquitetura de aprendizado profundo com poucos parâmetros para classificação multirrótulo de ECGs. Publicado nos anais do CBEB 2026. **Qualis Eventos histórico do CBEB** — B4 (Computação, 2017–2020). [DOI 10.5281/zenodo.22213388](https://zenodo.org/records/22213388) · [Relatório da CAPES](https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/avaliacao/09012022_RELATORIOQUALISEVENTOS20172020COMPUTACAO.PDF#page=8)
 - **ECG-Based Chagas Disease Classification under Weak Self-Reported Labels: A Comparison of Target Definitions in CODE-15%.** Em coautoria, ajudei a estruturar o estudo que compara definições da variável-alvo para a classificação da doença de Chagas com rótulos autorrelatados. Publicado nos anais do CBEB 2026. **Qualis Eventos histórico do CBEB** — B4 (Computação, 2017–2020). [DOI 10.5281/zenodo.23765699](https://zenodo.org/records/23765699) · [Relatório da CAPES](https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/avaliacao/09012022_RELATORIOQUALISEVENTOS20172020COMPUTACAO.PDF#page=8)
+
+## 💼 Experiência acadêmica e bolsas
+
+| Experiência | Instituição / financiamento | Período | Duração |
+| --- | --- | --- | --- |
+| Monitoria acadêmica — Programa de Iniciação à Docência (PID), 12 h semanais | UFC | 03/2024 – 11/2024 | 9 meses |
+| Iniciação Tecnológica Industrial (ITI) | UFC / CNPq | 01/05/2025 – 28/02/2026 | 10 meses |
+| Iniciação Científica (PIBIC), 64 h mensais | UFC / CNPq | 01/03/2026 – 31/08/2026 | 6 meses |
+
+**Projeto PIBIC:** Técnicas de Aprendizagem Automática para Detecção de Doença de Chagas através do Sinal ECG. Orientador: Prof. Dr. João Paulo do Vale Madeiro.
+
+**Total:** 25 meses de bolsas acadêmicas, contando os meses de vigência informados.
 
 ### 📊 Minhas Estatísticas
 
