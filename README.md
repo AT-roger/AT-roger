@@ -22,7 +22,7 @@ Trabalho com otimização de algoritmos e fluxos de processamento de scripts, es
 
 | Experiência | Duração |
 | --- | --- |
-| Monitoria acadêmica | — |
+| Monitoria acadêmica — Programa de Iniciação à Docência (PID), UFC, bolsista, 12 h semanais | 03/2024 – 11/2024 (9 meses) |
 | Bolsa de Iniciação Tecnológica e Industrial (ITI) | 10 meses |
 | Bolsa do Programa Institucional de Bolsas de Iniciação Científica (PIBIC) | 6 meses |
 
